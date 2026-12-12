@@ -10,18 +10,6 @@ Installe ou met à jour Visual Studio Code sur Linux depuis les paquets officiel
 
 ## Installation
 
-### Avec curl (recommandé)
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/mzeahmed/vscode-updater/main/install.sh | sh
-```
-
-Télécharge la dernière release pour votre architecture, vérifie son checksum et installe le binaire dans `/usr/local/bin` (sudo si nécessaire). Pour une version précise ou un autre dossier :
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/mzeahmed/vscode-updater/main/install.sh | VERSION=v1.0.0 BINDIR=~/.local/bin sh
-```
-
 ### Depuis les sources
 
 ```bash

@@ -5,6 +5,9 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 
 ## [Unreleased]
 
+### Supprimé
+- Script `install.sh` et l'installation avec `curl`. Installer depuis les sources (`make install`) ou avec `go install`.
+
 ## [1.0.0] - 2026-12-12
 
 ### Ajouté
